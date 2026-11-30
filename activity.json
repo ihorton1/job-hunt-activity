@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-11-30T09:40:37.889Z",
+  "generatedAt": "2026-11-30T10:42:44.612Z",
   "timeZone": "Europe/London",
   "days": [
     {
@@ -82,6 +82,10 @@
     {
       "date": "2026-11-26",
       "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "count": 2
     }
   ],
   "goals": [
@@ -281,7 +285,12 @@
       "number": 178,
       "title": "Read Learning SQL, 3rd Edition to strengthen SQL understanding",
       "completed": false,
-      "days": []
+      "days": [
+        {
+          "date": "2026-11-30",
+          "count": 2
+        }
+      ]
     }
   ]
 }

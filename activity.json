@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-07T13:36:39.002Z",
+  "generatedAt": "2026-12-07T14:57:14.281Z",
   "timeZone": "Europe/London",
   "days": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 1
+      "count": 2
     }
   ],
   "goals": [
@@ -336,6 +336,10 @@
         },
         {
           "date": "2026-12-03",
+          "count": 1
+        },
+        {
+          "date": "2026-12-07",
           "count": 1
         }
       ]
